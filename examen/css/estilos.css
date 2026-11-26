@@ -1,0 +1,101 @@
+*{
+	box-sizing: border-box;
+}
+body{
+	font-family: Arial;
+	background-color:#f4f1ea ;
+}
+header h1{
+	text-align: center;
+	font-size: 2.5em;
+}
+.subtitulo{
+	text-align: center;
+	color:gray;
+	font-style: italic;
+}
+h2 {
+	color:#2e7d32;
+}
+.destacado {
+	font-weight: bold;
+}
+nav a {
+	color:#1b5e20;
+}
+
+.tarjeta {
+	position: relative;
+	width: 600px;
+	background-color: white;
+	/* borde de 2px, solido verde */
+	border-style: solid;
+	border-width: 2px;
+	border-color: #2e7d32;
+	padding: 20px;
+	margin-top: 20px ;
+	margin-bottom: 20px;
+	margin-left: auto;
+	margin-right: auto;
+}
+.etiqueta{
+	position: relative;
+	float: right;
+	background-color: orange;
+	color:white;
+	padding: 4px 8px;
+}
+.foto {
+	position: relative;
+	float:left;
+	border-style: solid;
+	border-width: 3px;
+	padding: 5px;
+	margin:2px;
+	margin-right:10px;
+	width: 180px;
+	border-color: #2e7d32;
+}
+.zona{
+	height:220px ;
+	border-style: dashed;
+}
+.caja{
+	width: 160px;
+	padding: 10px;
+	border-style: solid;
+	border-width: 2px;
+	margin-bottom: 10px;
+}
+#caja1{
+	background-color: lightblue;
+	position: static;
+}
+#caja2{
+	position: relative;
+	background-color: lightgreen;
+	top: 20px;
+	left: 40px;
+}
+#caja3{
+	position: absolute;
+	right: 10px;
+	background-color: lightsalmon;
+}
+.col-izq{
+	float: left;
+	width: 60%;
+	background-color: white;
+	border-style: solid;
+}
+.col-der{
+	width: 35%;
+	float: right;
+	background-color: white;
+	border-style: solid;
+}
+footer{
+	clear:both;
+}
+/* Se veria verde, ya que tiene como prioridad (del mas bajo)
+al mas alto: hoja externa -> hoja interna -> hoja en linea  */

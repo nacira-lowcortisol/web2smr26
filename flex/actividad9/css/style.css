@@ -1,0 +1,37 @@
+*{
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+body{
+	width: 80%;
+	margin: 0 auto;
+	background: #191724;
+}
+.contenedor{
+	display: flex;
+	flex-direction: row;
+	justify-content: space-between;
+	align-items: center;
+	height: 50vh;
+	width: 100%;
+}
+.izq{
+	display: flex;
+	flex-direction: row;
+}
+.item{
+	border: 2px solid #1f1d2e;
+	background-color:#26233a ;
+	margin:10px;
+	padding:10px;
+	color:#e0def4;
+	text-align: center;
+}
+.item:hover{
+	border: 2px solid #908caa;
+	background-color:#6e6a86 ;
+}
+.item3{
+	margin-left: auto ;
+}

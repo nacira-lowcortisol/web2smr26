@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Club Senderista Sierra Norte</title>
+</head>
+<body>
+	<header>
+		<h1>Club Senderista Sierra Norte</h1>
+	</header>
+	<nav>
+		<ul>
+			<li><a href="#rutas">Rutas</a></li>
+			<li><a href="#Calendario">Calendario</a></li>
+			<li><a href="#inscripcion">Inscripción</a></li>
+		</ul>
+	</nav>
+	<main>
+		<section>
+			<h2 id="rutas">Proximas rutas</h2>
+			<img src="./img/montana.svg" alt="Dibujo simple de una montaña">
+			<!--El atributo alt es como la descripción de la imagen, util para por ejemplo
+			lectores de pantalla para gente con mala vision-->
+			<p>Paisaje de la sierra norte</p>
+			<ol>
+				<li>Ruta del Cares</li>
+				<ul>
+					<li style="list-style-type: circle">Hora de salida: 8:00</li>
+					<li style="list-style-type: circle">Material: botas de montaña y agua</li>
+				</ul>
+				<li>La Pedriza</li>
+				<li>Camino Schmid</li>
+			</ol>
+			<p>Más información sobre este deporte en <a href="https://es.wikipedia.org/wiki/Senderismo">Wikipedia</a></p>
+		</section>
+		<section>
+			<h2 id="Calendario">Calendario de salidas</h2>
+			<table border="2">
+				<caption>Salidas del próximo trimestre</caption>
+				<tr>
+					<th>Ruta</th>
+					<th>Dificultad</th>
+					<th>Fecha</th>
+					<th>Distancia (km)</th>
+				</tr>
+				<tr>
+					<td>Ruta del cares</td>
+					<td>Media</td>
+					<td>12/12/2026</td>
+					<td>24</td>
+				</tr>
+				<tr>
+					<td>La pedriza</td>
+					<td>Alta</td>
+					<td>09/01/2027</td>
+					<td>10</td>
+				</tr>
+				<tr>
+					<td>Camino Schmid</td>
+					<td>Baja</td>
+					<td>23/01/2027</td>
+					<td>8</td>
+				</tr>
+				<tr>
+					<td colspan="3">Total de kilómetros</td>
+					<td>42</td>
+				</tr>
+			</table>
+		</section>
+		<section>
+			<h2 id="inscripcion">Inscripción</h2>
+			<!--Formulario-->
+			<form action="" method="get">
+				<fieldset>
+				<legend>Datos de inscripción</legend>
+				<p>
+			       <label for="tnombre">Nombre:</label>
+			       <input type="text" name="tnombre" id="tnombre" required>
+			    </p>
+			    <p>
+			       <label for="tcorreo">Correo electrónico:</label>
+			       <input type="email" name="tcorreo" id="tcorreo" required>
+			    </p>
+			    <p>
+					<label for="selruta">Ciudad</label>
+					<select id="selruta">
+						<option value="CAR">Ruta del Cares</option>
+						<option value="PED">La Pedriza</option>
+						<option value="SCH">Camino Schmid</option>
+					</select>
+				<p>
+					<label>Nivel:</label>
+			
+					<input type="radio" id="princip" name="nivel" value="P">
+  					<label for="princip">Principiante</label>
+  			
+  					<input type="radio" id="medio" name="nivel" value="M">
+  					<label for="medio">Intermedio</label>
+  			
+  					<input type="radio" id="expert" name="nivel" value="E">
+  					<label for="expert">Experto</label>
+  				</p>
+  				<p>
+					<label>Material que necesita:</label>
+					<input type="checkbox" id="chckbast">
+					<label for="chckbast">Bastones</label>
+					<input type="checkbox" id="chckfront">
+					<label for="chckfront">Frontal</label>
+				</p>
+
+				<p>
+					<input type="checkbox" id="chckcond" required>
+					<label for="chckcond">Acepto las condiciones</label>
+				</p>
+				<p>
+					<label for="comment">Comentarios:</label><br>
+					<input type="text" id="comment">
+				</p>
+  				<input type="submit" id="btnEnvio" value="Enviar">
+		  		<input type="reset" id="btnBorrar" value="Borrar">
+		  		</fieldset>
+			</form>
+		</section>
+	</main>
+	<footer>
+		<p>© 2026 Club Senderista Sierra Norte · <a href="mailto:info@clubsenderista.es">mailto:info@clubsenderista.es</a></p>
+	</footer>
+</body>
+</html>
