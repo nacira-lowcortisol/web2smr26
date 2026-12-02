@@ -32,22 +32,19 @@ header .logo h1{
 	color:#64ffda;
 
 }
-main aside form{
-	width: 350px;
-	padding: 30px;
-	border-radius: 10px;
-	box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
-}
-main aside form input{
-	width: 100%;
-}
-main aside form #btnEnvio{
-	background-color:#d63384;
-	color:white;
-	width: 100%;
-	padding: 12px;
-	border-radius: 5px;
-	border:none;
-	font-size:1rem;
+form{
+	display: flex;
+	flex-direction: column;
 	font-weight: bold;
+	align-items: center;
+	gap: 3px;
+}
+.seccion1{
+	display:grid;
+	grid-template-columns: 1fr 2fr;
+	align-items: center;
+}
+.galeria{
+	display:grid;
+	grid-template-columns:1fr 1fr;
 }
