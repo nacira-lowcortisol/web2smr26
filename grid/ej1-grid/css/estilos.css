@@ -1,0 +1,48 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-size: 16px;
+}
+h1{
+    text-align: center;
+    font-size: 3rem;
+    padding: 2rem 0;
+}
+.grid_container{
+    margin: auto;
+    display: flex;
+    width: 90%;
+    align-items: center;
+    gap: 1em;
+    padding: 100px;
+}
+.mi_tarjeta{
+    overflow: hidden;
+    padding: 0.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    border-radius: 0.25rem;
+    border-width: 1px;
+    border-color:rgba(0,0,0,0.25);
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0,0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+.tarjeta_titulo{
+    font-size: 1.5rem;
+}
+.boton_tarjeta{
+    text-decoration: none;
+    padding: 0.75rem 2rem;
+    color:white;
+    border-radius: 2rem;
+    background-color: #2091f9;
+}
+.boton_tarjeta:hover{
+    color:#2091f9;
+    background-color:#e6dfdf;
+    transition: 0.5s ease-in-out;
+}

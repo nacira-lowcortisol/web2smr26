@@ -1,0 +1,28 @@
+.container{
+    display: grid;
+    gap: 1rem;
+    grid-template-areas: 
+    'header header header header header'
+    'izq main main main der'
+    'izq pie pie pie pie';
+}
+.cabecera{
+    background-color: #E9EAEA;
+    grid-area:header;
+}
+.barra_lateral_izq{
+    background-color: #B8B9B9;
+    grid-area: izq;
+}
+.barra_lateral_derecha{
+    background-color: #C8C9C9;
+    grid-area:der;
+}
+.main{
+    background-color: #D9D9DA;
+    grid-area:main;
+}
+.pie{
+    background-color: #ECD9D9;
+    grid-area:pie;
+}
