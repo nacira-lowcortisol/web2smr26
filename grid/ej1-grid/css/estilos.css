@@ -13,7 +13,8 @@ h1{
 }
 .grid_container{
     margin: auto;
-    display: flex;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
     width: 90%;
     align-items: center;
     gap: 1em;
