@@ -1,0 +1,167 @@
+*{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: arial;
+}
+body{
+	background-color: #1a1a1a;
+}
+header{
+	background: black;
+	display: flex;
+	border-bottom: solid 3px;
+	border-color: #00ff88;
+	align-items: center;
+	justify-content: space-between;
+	padding: 20px 40px;
+}
+/*Estilo de la navegación*/
+header nav ul{
+	list-style-type: none;
+	display: flex;
+	gap:20px;
+}
+header nav a {
+	color:white;
+	text-decoration: none;
+	font-weight: bold;
+	transition: color 0.4s;
+}
+header nav a:hover{
+	color:#00ff88;
+}
+header .logo h1{
+	margin-left: auto;
+	color:white;
+}
+.sec1{
+	display:flex;
+	flex-direction: row;
+	align-items: center;
+	background-color: #252525;
+	padding: 20px;
+}
+.formulario{
+	margin-left:auto;
+	border: #00ff88 2px solid;
+	width: 300px;
+	padding: 25px;
+	border-radius: 10px;
+	background-color: black;
+	align-self: flex-end; /* Para que el formulario salga a la derecha */
+}
+.formulario label{
+	color:gray;
+}
+.formulario input{
+	width: 100%;
+	margin-bottom: 15px;
+	background-color: #252525;
+	color:lightgray;
+	padding: 12px;
+	border-radius: 5px;
+	border-color: rgba(0, 0, 0, 0.0); /*Quitar borde que traen los
+										item del formulario*/
+}
+.formulario form .entrar{
+	background-color:#00FF88;
+	color:black;
+	font-size: 1rem;
+	border-radius: 5px;
+	font-weight: bold;
+	padding: 10px;
+	transition: 0.4s;
+	border-color: rgba(0, 0, 0, 0.0); /*Quitar borde que traen los
+										item del formulario*/
+}
+.formulario form .entrar:hover{
+	background-color: white;
+}
+form{
+	display: flex;
+	flex-direction: column;
+	gap: 3px;
+}
+.formulario h3{
+	text-align: center;
+	color:white;
+}
+.textdesc{
+	color:white;
+}
+.sec2{
+	width: 90%;
+	margin: auto; /* Para tener un poco de espacio por los lados y centrarlo*/
+}
+.sec2 h2{ 
+	text-align: center;
+	color:white;
+	margin-bottom: 30px;
+	border-bottom: 2px solid gray;
+	padding-bottom: 10px; 
+}
+.galeria{
+	display: grid;
+	grid-template-columns: repeat(3, 1fr); /* 3 columnas de 1 item para tener 2 filas */
+	gap: 30px;
+}
+.card{
+	display: flex;
+	flex-direction: column;
+	border: solid 1px gray;
+	padding: 15px;
+	border-radius: 8px;
+	background-color: #333;
+	text-align: center;
+	transition: 0.4s; /* Transicion para que se vea mas suave al pasar el ratón*/
+}
+.card:hover{
+	transform: translateY(-5px);
+	border-color: #00ff88;
+}
+.card img{
+	width: 50%;
+	max-width: 100%;
+	height: auto;
+	display: block;
+	align-self: center;
+}
+.card h3{
+	color: white;
+}
+.card p{
+	font-size: 1.2rem;
+	color: #00ff88;
+	font-weight: bold;
+}
+.card a{
+	text-decoration: none;
+	background-color: #00ff88;
+	color:black;
+	font-weight: bold;
+	padding: 10px;
+	border-radius: 8px;
+	transition: 0.4s;
+}
+.card a:hover{
+	background-color: white;
+}
+footer {
+	background-color: black;
+	text-align: center;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap:3px;
+	padding: 20px;
+	height: 80px;
+	margin-top: 40px;
+	font-size: 0.9rem;
+}
+footer p {
+	color: gray;
+}
+footer a {
+	color: #00ff88;
+}

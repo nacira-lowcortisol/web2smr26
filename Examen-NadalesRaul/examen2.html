@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Examen RA1 Y RA2 - Raúl Nadales</title>
+	<link rel="stylesheet" href="./css/estilos.css">
+</head>
+<body>
+	<header>
+		<div class="logo" id="inicio"> <!--Id para poder hacer el salto desde el footer-->
+		<h1>GAMING ZONE</h1>
+		</div>
+		<nav>
+			<ul>
+				<li><a href="#">Inicio</a></li>
+				<li><a href="#">Productos</a></li>
+				<li><a href="#">Ofertas</a></li>
+				<li><a href="https://iesmedinaazahara.es" target="_blank">Contacto</a></li>
+			</ul>
+			<!--Navegación con botón de contacto en nueva pestaña-->
+		</nav>
+	</header>
+	<main>
+		<section class="sec1"> <!--Primera sección con descripcion corta y formulario-->
+			<div class="textdesc">
+				<h2>Sube de nivel</h2>
+				<p>Equipate con los mejores perifericos. Rendimiento extremo para jugadores</p>
+			</div>
+			<div class="formulario">
+				<h3>INICIO SESIÓN</h3>
+				<form action="" method="post">
+					<label for="usuario">Usuario</label>
+                	<input type="text" name="usuario" id="usuario" placeholder="Login" required>
+
+                	<label for="contrasena">Contraseña</label>
+                	<input type="password" name="contrasena" id="contrasena" placeholder="******" required>
+
+                	<input type="submit" value="Entrar" class="entrar">
+				</form>
+			</div>
+		</section>
+		<section class="sec2"> <!--Galeria de productos-->
+			<h2>Productos destacados</h2>
+			<div class="galeria"> 
+			<article class="card">
+				<img src="./img/teclado.png" alt="Imagen de un teclado con retroiluminación">
+				<h3>Teclado RGB</h3>
+				<p>59.99€</p>
+				<a href="#">Comprar</a>
+			</article>
+			<article class="card">
+				<img src="./img/raton.png" alt="Imagen de un ratón gaming">
+				<h3>Ratón Pro</h3>
+				<p>34.50€</p>
+				<a href="#">Comprar</a>
+			</article>
+			<article class="card">
+				<img src="./img/auriculares.png" alt="Imagen de unos auriculars con micrófono">
+				<h3>Headset 7.1</h3>
+				<p>45.00€</p>
+				<a href="#">Comprar</a>
+			</article>
+			<article class="card">
+				<img src="./img/monitor.png" alt="Imagen de un monitor">
+				<h3>Monitor 144hz</h3>
+				<p>199.99€</p>
+				<a href="#">Comprar</a>
+			</article>
+			<article class="card">
+				<img src="./img/alfombrilla.jpg" alt="Imagen de una alfombrilla con diseño de star wars">
+				<h3>Alfombrilla XL RGB</h3>
+				<p>24.99€</p>
+				<a href="#">Comprar</a>
+			</article>
+			<article class="card">
+				<img src="./img/microfono.jpg" alt="Imagen de un microfono con un soporte">
+				<h3>Microfono Streaming</h3>
+				<p>69.90€</p>
+				<a href="#">Comprar</a>
+			</article>
+			</div>
+		</section>
+	</main>
+	<footer>
+		<p>© 2025 Gaming Zone - Examen SMR </p>
+		<a href="#inicio"> Volver arriba</a>
+	</footer>
+</body>
+</html>
